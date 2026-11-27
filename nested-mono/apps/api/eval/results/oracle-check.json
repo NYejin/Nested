@@ -1,0 +1,5701 @@
+{
+  "summary": {
+    "model": "oracle",
+    "referenceDate": "2026-11-18",
+    "queries": 40,
+    "runs": 1,
+    "exactMatchRate": 100,
+    "byTier": [
+      {
+        "tier": "easy",
+        "n": 14,
+        "exact": 100
+      },
+      {
+        "tier": "complex",
+        "n": 16,
+        "exact": 100
+      },
+      {
+        "tier": "vague",
+        "n": 10,
+        "exact": 100
+      }
+    ],
+    "perField": [
+      {
+        "field": "지역(구)",
+        "accuracy": 100,
+        "goldCount": 21,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "지역(동)",
+        "accuracy": 100,
+        "goldCount": 4,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "월세",
+        "accuracy": 100,
+        "goldCount": 13,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "임대 단위",
+        "accuracy": 100,
+        "goldCount": 10,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "건물 유형",
+        "accuracy": 100,
+        "goldCount": 19,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "편의시설",
+        "accuracy": 100,
+        "goldCount": 4,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "공용시설",
+        "accuracy": 100,
+        "goldCount": 0,
+        "recall": null,
+        "precision": null
+      },
+      {
+        "field": "반려동물",
+        "accuracy": 100,
+        "goldCount": 6,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "흡연",
+        "accuracy": 100,
+        "goldCount": 1,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "주차",
+        "accuracy": 100,
+        "goldCount": 5,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "성별 정책",
+        "accuracy": 100,
+        "goldCount": 4,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "인원",
+        "accuracy": 100,
+        "goldCount": 2,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "침실 수",
+        "accuracy": 100,
+        "goldCount": 3,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "입주일",
+        "accuracy": 100,
+        "goldCount": 6,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "거주 기간",
+        "accuracy": 100,
+        "goldCount": 2,
+        "recall": 100,
+        "precision": 100
+      },
+      {
+        "field": "정렬",
+        "accuracy": 100,
+        "goldCount": 3,
+        "recall": 100,
+        "precision": 100
+      }
+    ],
+    "errorTypes": {},
+    "fallbackCount": 0,
+    "droppedItems": 0,
+    "latencyMs": {
+      "avg": 0,
+      "p50": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "costUsdPerQuery": 0,
+    "tokensPerQuery": {
+      "input": 0,
+      "output": 0
+    },
+    "resultSetMatchRate": 100
+  },
+  "rows": [
+    {
+      "run": 0,
+      "id": 1,
+      "tier": "easy",
+      "query": "마포구 원룸",
+      "gold": {
+        "district": "마포구",
+        "buildingTypes": [
+          "STUDIO"
+        ]
+      },
+      "pred": {
+        "district": "마포구",
+        "buildingTypes": [
+          "STUDIO"
+        ]
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"마포구\"",
+          "pred": "\"마포구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"STUDIO\"]",
+          "pred": "[\"STUDIO\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 2,
+      "tier": "easy",
+      "query": "월세 60만원 이하",
+      "gold": {
+        "maxRent": 600000
+      },
+      "pred": {
+        "maxRent": 600000
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "|600000",
+          "pred": "|600000",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 3,
+      "tier": "easy",
+      "query": "주차 되는 숙소",
+      "gold": {
+        "parking": true
+      },
+      "pred": {
+        "parking": true
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "true",
+          "pred": "true",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 4,
+      "tier": "easy",
+      "query": "반려동물 가능한 곳",
+      "gold": {
+        "petsAllowed": true
+      },
+      "pred": {
+        "petsAllowed": true
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "true",
+          "pred": "true",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 5,
+      "tier": "easy",
+      "query": "성수동 숙소",
+      "gold": {
+        "neighborhood": "성수동"
+      },
+      "pred": {
+        "neighborhood": "성수동"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "\"성수동\"",
+          "pred": "\"성수동\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 6,
+      "tier": "easy",
+      "query": "여성 전용 개인실",
+      "gold": {
+        "gender": "FEMALE_ONLY",
+        "rentalUnits": [
+          "PRIVATE_ROOM"
+        ]
+      },
+      "pred": {
+        "rentalUnits": [
+          "PRIVATE_ROOM"
+        ],
+        "gender": "FEMALE_ONLY"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "[\"PRIVATE_ROOM\"]",
+          "pred": "[\"PRIVATE_ROOM\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "\"FEMALE_ONLY\"",
+          "pred": "\"FEMALE_ONLY\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 7,
+      "tier": "easy",
+      "query": "송파구 오피스텔",
+      "gold": {
+        "district": "송파구",
+        "buildingTypes": [
+          "OFFICETEL"
+        ]
+      },
+      "pred": {
+        "district": "송파구",
+        "buildingTypes": [
+          "OFFICETEL"
+        ]
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"송파구\"",
+          "pred": "\"송파구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"OFFICETEL\"]",
+          "pred": "[\"OFFICETEL\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 8,
+      "tier": "easy",
+      "query": "에어컨 있는 숙소",
+      "gold": {
+        "amenities": [
+          "aircon"
+        ]
+      },
+      "pred": {
+        "amenities": [
+          "aircon"
+        ]
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "[\"aircon\"]",
+          "pred": "[\"aircon\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 9,
+      "tier": "easy",
+      "query": "다음 달 입주 가능한 곳",
+      "gold": {
+        "moveInDate": "2026-12-01"
+      },
+      "pred": {
+        "moveInDate": "2026-12-01"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "\"2026-12-01\"",
+          "pred": "\"2026-12-01\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 10,
+      "tier": "easy",
+      "query": "홍대 근처 숙소",
+      "gold": {
+        "district": "마포구"
+      },
+      "pred": {
+        "district": "마포구"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"마포구\"",
+          "pred": "\"마포구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 11,
+      "tier": "easy",
+      "query": "판교 아파트",
+      "gold": {
+        "district": "분당구",
+        "buildingTypes": [
+          "APARTMENT"
+        ]
+      },
+      "pred": {
+        "district": "분당구",
+        "buildingTypes": [
+          "APARTMENT"
+        ]
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"분당구\"",
+          "pred": "\"분당구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"APARTMENT\"]",
+          "pred": "[\"APARTMENT\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 12,
+      "tier": "easy",
+      "query": "다인실 침대 하나만 필요해요",
+      "gold": {
+        "rentalUnits": [
+          "BED"
+        ]
+      },
+      "pred": {
+        "rentalUnits": [
+          "BED"
+        ]
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "[\"BED\"]",
+          "pred": "[\"BED\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 13,
+      "tier": "easy",
+      "query": "투룸 이상",
+      "gold": {
+        "minBedrooms": 2
+      },
+      "pred": {
+        "minBedrooms": 2
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "2",
+          "pred": "2",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 14,
+      "tier": "easy",
+      "query": "월세 100만원 이상 독채",
+      "gold": {
+        "minRent": 1000000,
+        "rentalUnits": [
+          "WHOLE"
+        ]
+      },
+      "pred": {
+        "minRent": 1000000,
+        "rentalUnits": [
+          "WHOLE"
+        ]
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "1000000|",
+          "pred": "1000000|",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "[\"WHOLE\"]",
+          "pred": "[\"WHOLE\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 15,
+      "tier": "complex",
+      "query": "강남역 근처 반려동물 되는 월 80 이하 원룸, 12월 입주",
+      "gold": {
+        "district": "강남구",
+        "petsAllowed": true,
+        "maxRent": 800000,
+        "buildingTypes": [
+          "STUDIO"
+        ],
+        "moveInDate": "2026-12-01"
+      },
+      "pred": {
+        "district": "강남구",
+        "maxRent": 800000,
+        "buildingTypes": [
+          "STUDIO"
+        ],
+        "petsAllowed": true,
+        "moveInDate": "2026-12-01"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"강남구\"",
+          "pred": "\"강남구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "|800000",
+          "pred": "|800000",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"STUDIO\"]",
+          "pred": "[\"STUDIO\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "true",
+          "pred": "true",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "\"2026-12-01\"",
+          "pred": "\"2026-12-01\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 16,
+      "tier": "complex",
+      "query": "성수동 오피스텔 월세 70만원대 주차 가능",
+      "gold": {
+        "neighborhood": "성수동",
+        "buildingTypes": [
+          "OFFICETEL"
+        ],
+        "minRent": 700000,
+        "maxRent": 799999,
+        "parking": true
+      },
+      "pred": {
+        "neighborhood": "성수동",
+        "minRent": 700000,
+        "maxRent": 799999,
+        "buildingTypes": [
+          "OFFICETEL"
+        ],
+        "parking": true
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "\"성수동\"",
+          "pred": "\"성수동\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "700000|799999",
+          "pred": "700000|799999",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"OFFICETEL\"]",
+          "pred": "[\"OFFICETEL\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "true",
+          "pred": "true",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 17,
+      "tier": "complex",
+      "query": "여의도 근처 여성 전용 개인실 월 60~90",
+      "gold": {
+        "district": "영등포구",
+        "gender": "FEMALE_ONLY",
+        "rentalUnits": [
+          "PRIVATE_ROOM"
+        ],
+        "minRent": 600000,
+        "maxRent": 900000
+      },
+      "pred": {
+        "district": "영등포구",
+        "minRent": 600000,
+        "maxRent": 900000,
+        "rentalUnits": [
+          "PRIVATE_ROOM"
+        ],
+        "gender": "FEMALE_ONLY"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"영등포구\"",
+          "pred": "\"영등포구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "600000|900000",
+          "pred": "600000|900000",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "[\"PRIVATE_ROOM\"]",
+          "pred": "[\"PRIVATE_ROOM\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "\"FEMALE_ONLY\"",
+          "pred": "\"FEMALE_ONLY\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 18,
+      "tier": "complex",
+      "query": "잠실 아파트 독채, 2명이서 쓸 건데 반려동물 가능해야 해요",
+      "gold": {
+        "district": "송파구",
+        "buildingTypes": [
+          "APARTMENT"
+        ],
+        "rentalUnits": [
+          "WHOLE"
+        ],
+        "minCapacity": 2,
+        "petsAllowed": true
+      },
+      "pred": {
+        "district": "송파구",
+        "rentalUnits": [
+          "WHOLE"
+        ],
+        "buildingTypes": [
+          "APARTMENT"
+        ],
+        "petsAllowed": true,
+        "minCapacity": 2
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"송파구\"",
+          "pred": "\"송파구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "[\"WHOLE\"]",
+          "pred": "[\"WHOLE\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"APARTMENT\"]",
+          "pred": "[\"APARTMENT\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "true",
+          "pred": "true",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "2",
+          "pred": "2",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 19,
+      "tier": "complex",
+      "query": "마포구 투룸 90만원 이하 주차 필요",
+      "gold": {
+        "district": "마포구",
+        "minBedrooms": 2,
+        "maxRent": 900000,
+        "parking": true
+      },
+      "pred": {
+        "district": "마포구",
+        "maxRent": 900000,
+        "parking": true,
+        "minBedrooms": 2
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"마포구\"",
+          "pred": "\"마포구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "|900000",
+          "pred": "|900000",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "true",
+          "pred": "true",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "2",
+          "pred": "2",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 20,
+      "tier": "complex",
+      "query": "내년 1월부터 6개월 살 서초구 원룸",
+      "gold": {
+        "district": "서초구",
+        "buildingTypes": [
+          "STUDIO"
+        ],
+        "moveInDate": "2027-01-01",
+        "stayMonths": 6
+      },
+      "pred": {
+        "district": "서초구",
+        "buildingTypes": [
+          "STUDIO"
+        ],
+        "moveInDate": "2027-01-01",
+        "stayMonths": 6
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"서초구\"",
+          "pred": "\"서초구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"STUDIO\"]",
+          "pred": "[\"STUDIO\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "\"2027-01-01\"",
+          "pred": "\"2027-01-01\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "6",
+          "pred": "6",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 21,
+      "tier": "complex",
+      "query": "연남동 주택 반려동물 가능 월세 80 이하",
+      "gold": {
+        "neighborhood": "연남동",
+        "buildingTypes": [
+          "HOUSE"
+        ],
+        "petsAllowed": true,
+        "maxRent": 800000
+      },
+      "pred": {
+        "neighborhood": "연남동",
+        "maxRent": 800000,
+        "buildingTypes": [
+          "HOUSE"
+        ],
+        "petsAllowed": true
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "\"연남동\"",
+          "pred": "\"연남동\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "|800000",
+          "pred": "|800000",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"HOUSE\"]",
+          "pred": "[\"HOUSE\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "true",
+          "pred": "true",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 22,
+      "tier": "complex",
+      "query": "상암 쪽 다인실 월 50 이하 12월 입주",
+      "gold": {
+        "district": "마포구",
+        "rentalUnits": [
+          "BED"
+        ],
+        "maxRent": 500000,
+        "moveInDate": "2026-12-01"
+      },
+      "pred": {
+        "district": "마포구",
+        "maxRent": 500000,
+        "rentalUnits": [
+          "BED"
+        ],
+        "moveInDate": "2026-12-01"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"마포구\"",
+          "pred": "\"마포구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "|500000",
+          "pred": "|500000",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "[\"BED\"]",
+          "pred": "[\"BED\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "\"2026-12-01\"",
+          "pred": "\"2026-12-01\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 23,
+      "tier": "complex",
+      "query": "이태원 남성 전용 개인실 에어컨 와이파이 있는 곳",
+      "gold": {
+        "district": "용산구",
+        "gender": "MALE_ONLY",
+        "rentalUnits": [
+          "PRIVATE_ROOM"
+        ],
+        "amenities": [
+          "aircon",
+          "wifi"
+        ]
+      },
+      "pred": {
+        "district": "용산구",
+        "rentalUnits": [
+          "PRIVATE_ROOM"
+        ],
+        "amenities": [
+          "aircon",
+          "wifi"
+        ],
+        "gender": "MALE_ONLY"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"용산구\"",
+          "pred": "\"용산구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "[\"PRIVATE_ROOM\"]",
+          "pred": "[\"PRIVATE_ROOM\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "[\"aircon\",\"wifi\"]",
+          "pred": "[\"aircon\",\"wifi\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "\"MALE_ONLY\"",
+          "pred": "\"MALE_ONLY\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 24,
+      "tier": "complex",
+      "query": "송도 오피스텔 월 70 이하 주차",
+      "gold": {
+        "district": "연수구",
+        "buildingTypes": [
+          "OFFICETEL"
+        ],
+        "maxRent": 700000,
+        "parking": true
+      },
+      "pred": {
+        "district": "연수구",
+        "maxRent": 700000,
+        "buildingTypes": [
+          "OFFICETEL"
+        ],
+        "parking": true
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"연수구\"",
+          "pred": "\"연수구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "|700000",
+          "pred": "|700000",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"OFFICETEL\"]",
+          "pred": "[\"OFFICETEL\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "true",
+          "pred": "true",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 25,
+      "tier": "complex",
+      "query": "광교 근처 아파트 3명 가능하고 방 2개 이상",
+      "gold": {
+        "district": "영통구",
+        "buildingTypes": [
+          "APARTMENT"
+        ],
+        "minCapacity": 3,
+        "minBedrooms": 2
+      },
+      "pred": {
+        "district": "영통구",
+        "buildingTypes": [
+          "APARTMENT"
+        ],
+        "minCapacity": 3,
+        "minBedrooms": 2
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"영통구\"",
+          "pred": "\"영통구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"APARTMENT\"]",
+          "pred": "[\"APARTMENT\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "3",
+          "pred": "3",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "2",
+          "pred": "2",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 26,
+      "tier": "complex",
+      "query": "구로디지털단지 원룸 월 55 이하 흡연 가능",
+      "gold": {
+        "district": "구로구",
+        "buildingTypes": [
+          "STUDIO"
+        ],
+        "maxRent": 550000,
+        "smokingAllowed": true
+      },
+      "pred": {
+        "district": "구로구",
+        "maxRent": 550000,
+        "buildingTypes": [
+          "STUDIO"
+        ],
+        "smokingAllowed": true
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"구로구\"",
+          "pred": "\"구로구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "|550000",
+          "pred": "|550000",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"STUDIO\"]",
+          "pred": "[\"STUDIO\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "true",
+          "pred": "true",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 27,
+      "tier": "complex",
+      "query": "합정동 개인실 엘리베이터 있고 반려동물 가능",
+      "gold": {
+        "neighborhood": "합정동",
+        "rentalUnits": [
+          "PRIVATE_ROOM"
+        ],
+        "amenities": [
+          "elevator"
+        ],
+        "petsAllowed": true
+      },
+      "pred": {
+        "neighborhood": "합정동",
+        "rentalUnits": [
+          "PRIVATE_ROOM"
+        ],
+        "amenities": [
+          "elevator"
+        ],
+        "petsAllowed": true
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "\"합정동\"",
+          "pred": "\"합정동\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "[\"PRIVATE_ROOM\"]",
+          "pred": "[\"PRIVATE_ROOM\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "[\"elevator\"]",
+          "pred": "[\"elevator\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "true",
+          "pred": "true",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 28,
+      "tier": "complex",
+      "query": "신림 쪽 2월 입주 3개월만 살 원룸 월 50~65",
+      "gold": {
+        "district": "관악구",
+        "buildingTypes": [
+          "STUDIO"
+        ],
+        "moveInDate": "2027-02-01",
+        "stayMonths": 3,
+        "minRent": 500000,
+        "maxRent": 650000
+      },
+      "pred": {
+        "district": "관악구",
+        "minRent": 500000,
+        "maxRent": 650000,
+        "buildingTypes": [
+          "STUDIO"
+        ],
+        "moveInDate": "2027-02-01",
+        "stayMonths": 3
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"관악구\"",
+          "pred": "\"관악구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "500000|650000",
+          "pred": "500000|650000",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"STUDIO\"]",
+          "pred": "[\"STUDIO\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "\"2027-02-01\"",
+          "pred": "\"2027-02-01\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "3",
+          "pred": "3",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 29,
+      "tier": "complex",
+      "query": "청라 주차되는 아파트 독채 월세 90 이하",
+      "gold": {
+        "district": "서구",
+        "parking": true,
+        "buildingTypes": [
+          "APARTMENT"
+        ],
+        "rentalUnits": [
+          "WHOLE"
+        ],
+        "maxRent": 900000
+      },
+      "pred": {
+        "district": "서구",
+        "maxRent": 900000,
+        "rentalUnits": [
+          "WHOLE"
+        ],
+        "buildingTypes": [
+          "APARTMENT"
+        ],
+        "parking": true
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"서구\"",
+          "pred": "\"서구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "|900000",
+          "pred": "|900000",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "[\"WHOLE\"]",
+          "pred": "[\"WHOLE\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"APARTMENT\"]",
+          "pred": "[\"APARTMENT\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "true",
+          "pred": "true",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 30,
+      "tier": "complex",
+      "query": "강서구 마곡 여성 전용 다인실 세탁기 있는 곳",
+      "gold": {
+        "district": "강서구",
+        "gender": "FEMALE_ONLY",
+        "rentalUnits": [
+          "BED"
+        ],
+        "amenities": [
+          "laundry"
+        ]
+      },
+      "pred": {
+        "district": "강서구",
+        "rentalUnits": [
+          "BED"
+        ],
+        "amenities": [
+          "laundry"
+        ],
+        "gender": "FEMALE_ONLY"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"강서구\"",
+          "pred": "\"강서구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "[\"BED\"]",
+          "pred": "[\"BED\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "[\"laundry\"]",
+          "pred": "[\"laundry\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "\"FEMALE_ONLY\"",
+          "pred": "\"FEMALE_ONLY\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 31,
+      "tier": "vague",
+      "query": "강남 저렴한 원룸",
+      "gold": {
+        "district": "강남구",
+        "buildingTypes": [
+          "STUDIO"
+        ],
+        "sort": "price_asc"
+      },
+      "pred": {
+        "district": "강남구",
+        "buildingTypes": [
+          "STUDIO"
+        ],
+        "sort": "price_asc"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"강남구\"",
+          "pred": "\"강남구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"STUDIO\"]",
+          "pred": "[\"STUDIO\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "\"price_asc\"",
+          "pred": "\"price_asc\"",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 32,
+      "tier": "vague",
+      "query": "역 근처 조용한 곳",
+      "gold": {},
+      "pred": {},
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 33,
+      "tier": "vague",
+      "query": "홍대 쪽 깨끗하고 넓은 방",
+      "gold": {
+        "district": "마포구"
+      },
+      "pred": {
+        "district": "마포구"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"마포구\"",
+          "pred": "\"마포구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 34,
+      "tier": "vague",
+      "query": "가성비 좋은 오피스텔",
+      "gold": {
+        "buildingTypes": [
+          "OFFICETEL"
+        ],
+        "sort": "price_asc"
+      },
+      "pred": {
+        "buildingTypes": [
+          "OFFICETEL"
+        ],
+        "sort": "price_asc"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"OFFICETEL\"]",
+          "pred": "[\"OFFICETEL\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "\"price_asc\"",
+          "pred": "\"price_asc\"",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 35,
+      "tier": "vague",
+      "query": "성수 쪽 너무 비싸지 않은 원룸",
+      "gold": {
+        "district": "성동구",
+        "buildingTypes": [
+          "STUDIO"
+        ]
+      },
+      "pred": {
+        "district": "성동구",
+        "buildingTypes": [
+          "STUDIO"
+        ]
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"성동구\"",
+          "pred": "\"성동구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"STUDIO\"]",
+          "pred": "[\"STUDIO\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 36,
+      "tier": "vague",
+      "query": "지하철역 가까운 신축 아파트",
+      "gold": {
+        "buildingTypes": [
+          "APARTMENT"
+        ]
+      },
+      "pred": {
+        "buildingTypes": [
+          "APARTMENT"
+        ]
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"APARTMENT\"]",
+          "pred": "[\"APARTMENT\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 37,
+      "tier": "vague",
+      "query": "당장 들어갈 수 있는 저렴한 방",
+      "gold": {
+        "moveInDate": "2026-11-18",
+        "sort": "price_asc"
+      },
+      "pred": {
+        "moveInDate": "2026-11-18",
+        "sort": "price_asc"
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "\"2026-11-18\"",
+          "pred": "\"2026-11-18\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "\"price_asc\"",
+          "pred": "\"price_asc\"",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 38,
+      "tier": "vague",
+      "query": "조용하고 채광 좋은 분당 주택",
+      "gold": {
+        "district": "분당구",
+        "buildingTypes": [
+          "HOUSE"
+        ]
+      },
+      "pred": {
+        "district": "분당구",
+        "buildingTypes": [
+          "HOUSE"
+        ]
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "\"분당구\"",
+          "pred": "\"분당구\"",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"HOUSE\"]",
+          "pred": "[\"HOUSE\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 39,
+      "tier": "vague",
+      "query": "노원구 월 60 이하 원룸",
+      "gold": {
+        "maxRent": 600000,
+        "buildingTypes": [
+          "STUDIO"
+        ]
+      },
+      "pred": {
+        "maxRent": 600000,
+        "buildingTypes": [
+          "STUDIO"
+        ]
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "|600000",
+          "pred": "|600000",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "[\"STUDIO\"]",
+          "pred": "[\"STUDIO\"]",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    },
+    {
+      "run": 0,
+      "id": 40,
+      "tier": "vague",
+      "query": "보증금 적은 반려동물 가능한 집",
+      "gold": {
+        "petsAllowed": true
+      },
+      "pred": {
+        "petsAllowed": true
+      },
+      "dropped": [],
+      "fallback": null,
+      "latencyMs": 0,
+      "usage": null,
+      "diffs": [
+        {
+          "field": "지역(구)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "지역(동)",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "월세",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "임대 단위",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "건물 유형",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "편의시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "공용시설",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "반려동물",
+          "gold": "true",
+          "pred": "true",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "흡연",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "주차",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "성별 정책",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "인원",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "침실 수",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "입주일",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "거주 기간",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        },
+        {
+          "field": "정렬",
+          "gold": "",
+          "pred": "",
+          "ok": true,
+          "type": null
+        }
+      ],
+      "exact": true,
+      "resultSetMatch": true
+    }
+  ]
+}

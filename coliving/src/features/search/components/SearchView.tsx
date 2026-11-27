@@ -20,6 +20,7 @@ import { PropertyCard, PropertyCardSkeleton } from "./PropertyCard";
 import { SearchMap } from "./SearchMap";
 import { SearchPropertyPreview } from "./SearchPropertyPreview";
 import { FilterSheet } from "./FilterSheet";
+import { NlSearchBar } from "./NlSearchBar";
 
 const QUICK_BUILDING_TYPES: BuildingType[] = [
   "house",
@@ -233,6 +234,8 @@ export function SearchView() {
   return (
     <div className="wrap search-page-shell">
       <div className="search-toolbar">
+        <NlSearchBar onApply={commit} />
+
         <div className="search-toolbar-row">
           <div className="card search-query-field">
             <span aria-hidden="true" />

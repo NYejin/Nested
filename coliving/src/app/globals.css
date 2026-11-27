@@ -2584,3 +2584,31 @@ header button {
   }
 }
 /* ── End search pagination ───────────────────────────────────── */
+
+/* ── 자연어 검색 (NlSearchBar) ───────────────────────────────── */
+.nl-search { margin-bottom: 12px; }
+.nl-search-field {
+  display: flex; align-items: center; gap: 10px;
+  min-height: 48px; padding: 8px 8px 8px 16px; border-radius: var(--r-pill);
+}
+.nl-search-badge {
+  font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 3px 8px; border-radius: var(--r-pill);
+  background: var(--primary-soft); color: var(--primary);
+}
+.nl-search-result { margin-top: 8px; }
+.nl-search-note { margin: 0 0 6px; font-size: 13px; color: var(--text-2); }
+.nl-search-dropped { color: var(--text-2); font-size: 12px; }
+.nl-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+.nl-chip { padding: 4px 6px 4px 12px; gap: 4px; }
+.nl-chip-label, .nl-chip-btn {
+  border: 0; background: transparent; color: inherit; cursor: pointer; font: inherit;
+}
+.nl-chip-label:disabled { cursor: default; }
+.nl-chip-btn { padding: 2px 7px; border-radius: var(--r-pill); }
+.nl-chip-btn:hover { background: var(--primary-soft); }
+.nl-chip-editor { display: inline-flex; align-items: center; gap: 4px; }
+.nl-chip-editor input, .nl-chip-editor select {
+  font: inherit; max-width: 140px; border: 1px solid var(--border);
+  border-radius: 8px; padding: 2px 6px; background: var(--surface); color: var(--text);
+}

@@ -12,6 +12,7 @@ import {
 import { PrismaService } from "../../prisma/prisma.service";
 import { RedisService } from "../../redis/redis.module";
 import { RoomsController } from "./rooms.controller";
+import { NlSearchService } from "./nl-search/nl-search.service";
 import { RoomsService } from "./rooms.service";
 import { GeocodingService } from "./geocoding.service";
 import { LegalRegionService } from "./legal-region.service";
@@ -66,6 +67,7 @@ export class RoomsResolver {
     RoomsService,
     GeocodingService,
     LegalRegionService,
+    NlSearchService,
   ],
 })
 export class RoomsModule {}

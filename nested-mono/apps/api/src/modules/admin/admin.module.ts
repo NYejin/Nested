@@ -1138,6 +1138,19 @@ export class AdminService {
       return payoutDue <= now;
     }).length;
 
+    // 이번 달 쿠폰 할인액(사이트 부담). 매출 추이 차트·/admin/revenue의
+    // "실제 순수익"과 같은 기준 — 결제 완료(PAID) 시점이 이번 달인 예약 중
+    // 쿠폰이 적용된 건의 discount 합계.
+    const monthCouponRows = await this.prisma.$queryRaw<{ total: bigint | number | null }[]>`
+      SELECT COALESCE(SUM(r."discount"), 0) AS total
+      FROM "Reservation" r
+      JOIN "Payment" p ON p."reservationId" = r.id
+      WHERE p.status = 'PAID'
+        AND r."couponId" IS NOT NULL
+        AND p."createdAt" >= ${monthStart}
+    `;
+    const monthCouponDiscount = Number(monthCouponRows[0]?.total ?? 0);
+
     return {
       today: {
         reservations: { value: todayReservations, delta: delta(todayReservations, ydayReservations) },
@@ -1149,7 +1162,8 @@ export class AdminService {
       },
       month: {
         revenue: monthRevenue,
-        netProfit: Math.round(monthRevenue * 0.05),
+        // 순수익 = 수수료 수익(매출의 5%) - 쿠폰 할인액. 차트와 같은 정의.
+        netProfit: Math.round(monthRevenue * 0.05) - monthCouponDiscount,
       },
       totals: {
         hosts: hostCount,
@@ -1287,10 +1301,8 @@ export class AdminService {
       const label =
         granularity === "month" ? `${d.getMonth() + 1}월` : granularity === "day" ? `${d.getDate()}일` : `${d.getMonth() + 1}/${d.getDate()}`;
       const revenue = paidByBucket.get(key(d)) ?? 0;
-      // 수수료 = 매출의 5%(플랫폼 정책). 순수익은 대시보드 KPI 카드의
-      // "이번 달 순수익"(=수수료와 같은 값, 어림계산)과는 다르게, 여기선
-      // "매출에서 수수료를 뗀 나머지"로 정의한다 — 세 선이 서로 겹치지
-      // 않고 각자 의미 있는 값을 보여주려면 이렇게 나눠야 한다.
+      // 수수료 = 매출의 5%(플랫폼 정책). 순수익 = 수수료 - 쿠폰 할인액으로,
+      // 대시보드 KPI의 "이번 달 순수익"과 같은 정의다.
       const commission = Math.round(revenue * 0.05);
       const couponDiscount = couponByBucket.get(key(d)) ?? 0;
       trend.push({

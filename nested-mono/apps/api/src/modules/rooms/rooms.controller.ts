@@ -9,11 +9,17 @@ import {
   Query,
   UseGuards,
   Req,
+  BadRequestException,
+  HttpException,
+  HttpStatus,
 } from "@nestjs/common";
 import { JwtService } from "@nestjs/jwt";
 import { z } from "zod";
 import { RoomsService } from "./rooms.service";
 import { LegalRegionService } from "./legal-region.service";
+import { NlSearchService, MAX_QUERY_LENGTH } from "./nl-search/nl-search.service";
+import { toSearchQuery } from "./nl-search/nl-search.criteria";
+import { NlRateLimiter } from "./nl-search/nl-rate-limiter";
 import { ZodValidationPipe } from "../../common/pipes/zod-validation.pipe";
 import {
   JwtAuthGuard,
@@ -211,7 +217,29 @@ export class RoomsController {
     private readonly rooms: RoomsService,
     private readonly legalRegions: LegalRegionService,
     private readonly jwt: JwtService,
+    private readonly nlSearch: NlSearchService,
   ) {}
+
+  private readonly nlLimiter = new NlRateLimiter();
+
+  // POST /rooms/nl-search — 자연어 → 검증된 검색 조건. 실제 검색은 클라이언트가
+  // 기존 GET /rooms 로 실행하며, 여기서는 같은 조건이 기존 검색 로직에서
+  // 몇 건을 반환하는지(total)만 함께 알려 준다.
+  @Post("nl-search")
+  async nlSearchParse(@Body() body: any, @Req() req: any) {
+    const text = typeof body?.query === "string" ? body.query.trim() : "";
+    if (!text) throw new BadRequestException("검색어를 입력해주세요.");
+    if (text.length > MAX_QUERY_LENGTH) {
+      throw new BadRequestException(`검색어는 ${MAX_QUERY_LENGTH}자 이하로 입력해주세요.`);
+    }
+    if (!this.nlLimiter.allow(req.ip ?? "unknown")) {
+      throw new HttpException("요청이 너무 많습니다. 잠시 후 다시 시도해주세요.", HttpStatus.TOO_MANY_REQUESTS);
+    }
+
+    const parsed = await this.nlSearch.parse(text);
+    const result = await this.rooms.search({ ...toSearchQuery(parsed.criteria), take: 1 });
+    return { ...parsed, total: (result as any).total ?? 0 };
+  }
 
   @Get("regions")
   async regions(

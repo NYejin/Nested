@@ -1,5 +1,6 @@
 import { PrismaClient } from "@prisma/client";
 import * as bcrypt from "bcryptjs";
+import { seedExtraRooms } from "./seed-rooms-extra";
 
 // Seeds a host, a guest, and a couple of published rooms — now with photos,
 // amenities, and reviews so detail pages render fully after seeding.
@@ -309,6 +310,9 @@ async function main() {
       },
     });
   }
+
+  // 자연어 숙소 검색 개발·평가용 추가 숙소 60개 (seed-rooms-extra.ts)
+  await seedExtraRooms(prisma, host.id, amenityByKey);
 
   await prisma.coupon.upsert({
     where: { code: "WELCOME5" },
